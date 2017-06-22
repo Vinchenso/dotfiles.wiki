@@ -1,0 +1,11 @@
+# Installation Notes
+
+## Install VM 
+
+* Don't use docker and vagrant - TUI and added complexity
+
+* Follow the instruction in the following [link](https://www.lifewire.com/g00/run-ubuntu-within-windows-virtualbox-2202098?i10c.referrer=https%3A%2F%2Fwww.google.co.za%2F) to install Ubuntu/Mint image using virtual box
+* Install zsh before installing Rails and make default shell 
+`sudo apt-get install zsh` &&
+`chsh -s /usr/bin/zsh`
+* Use GoRails Guides to install Rails,DB,ruby,rbenv in the this [link](https://gorails.com/setup/ubuntu/16.04) (No DB passwords)

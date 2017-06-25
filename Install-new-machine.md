@@ -9,3 +9,21 @@
 `sudo apt-get install zsh` &&
 `chsh -s /usr/bin/zsh`
 * Use GoRails Guides to install Rails,DB,ruby,rbenv in the this [link](https://gorails.com/setup/ubuntu/16.04) (No DB passwords)
+
+---
+## Configure VM for Dev
+
+* Git clone Dotfiles
+* Export Directories ie home/old/zsh -> home/new/zsh
+* Dotfile symlinks `ln -sf Target Link`
+* Install Zsh & Plugins (refer to .zshrc)
+* Spaceship theme(manual with patched presets fonts in spaceship repo)
+* Install Vim with all flags (py and lua)  
+* InstallVim Plug
+* FZF 
+* Install Ag
+* Gogh Terminal themes
+
+
+
+

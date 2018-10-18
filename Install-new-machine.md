@@ -20,12 +20,14 @@
 * Install Zsh & Plugins (refer to .zshrc)
 * Spaceship theme(manual with patched presets fonts in spaceship repo)
 * Install Vim with all flags (py and lua)  
-* Apt install vim-gtk, xclip
+* Apt install vim-nox, xclip
+* Install latest tmux
+* Create ssh-key
 * FZF 
 * Install Ag
 * Gogh Terminal themes
 * Add Gnome3 + Gnome extenstions and osXArc Darker theme
-
-
+* Install Yarn [Link](https://yarnpkg.com/lang/en/docs/install/#debian-stable)
+* Install Vscode [Link](https://code.visualstudio.com/docs/?dv=linux64_deb)
 
 

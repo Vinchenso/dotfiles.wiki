@@ -31,3 +31,18 @@
 * Install Vscode [Link](https://code.visualstudio.com/docs/?dv=linux64_deb)
 
 
+---
+## Configure VM for Dev
+
+* Git clone Dotfiles
+* Dotfile symlinks `ln Target Link`
+* Gogh Terminal themes - [Github](https://github.com/Mayccoll/Gogh)
+* Install Fish shell `sudo pacman -S fish`
+* Make Fish default shell chsh -s `which fish`
+* Install SpaceFish - [Github](https://github.com/matchai/spacefish)
+* Install NVM and fish wrappers
+[Github install link](https://github.com/creationix/nvm)
+`omf install https://github.com/FabioAntunes/fish-nvm`
+`omf install https://github.com/edc/bass`
+* Install Ripgrep
+* Install latest tmux

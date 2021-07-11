@@ -16,3 +16,4 @@
 * Gogh Terminal themes - [Github](https://github.com/Mayccoll/Gogh)
 * Install Yarn [Link](https://yarnpkg.com/lang/en/docs/install/#debian-stable)
 * Install Vscode [Link](https://code.visualstudio.com/docs/?dv=linux64_deb)
+* [Transfer SSH Keys](https://readybytes.in/blog/easiest-method-to-copy-ssh-keys-of-one-machine-to-another-machine-in-linux)
